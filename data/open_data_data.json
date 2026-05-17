@@ -1,0 +1,88 @@
+[
+    {
+        "source": "open_data",
+        "title": "Data.gov Home - Data.gov",
+        "links": [
+            {
+                "text": "Skip to main content",
+                "href": "#main-content"
+            },
+            {
+                "text": "catalog.data.gov",
+                "href": "https://catalog.data.gov"
+            },
+            {
+                "text": "",
+                "href": "/"
+            },
+            {
+                "text": "Data",
+                "href": "https://catalog.data.gov"
+            },
+            {
+                "text": "Metrics",
+                "href": "/metrics"
+            },
+            {
+                "text": "Open Government",
+                "href": "/open-gov"
+            },
+            {
+                "text": "Contact",
+                "href": "/contact"
+            },
+            {
+                "text": "User Guide",
+                "href": "/user-guide/"
+            },
+            {
+                "text": "User Guide",
+                "href": "/user-guide/"
+            },
+            {
+                "text": "Most Viewed Datasets",
+                "href": "https://catalog.data.gov/?sort=popularity"
+            },
+            {
+                "text": "Recently Added Datasets",
+                "href": "https://catalog.data.gov/?sort=last_harvested_date"
+            },
+            {
+                "text": "Datasets by Organization",
+                "href": "https://catalog.data.gov/organization"
+            },
+            {
+                "text": "Geospatial",
+                "href": "https://catalog.data.gov/?spatial_filter=geospatial"
+            },
+            {
+                "text": "About Us",
+                "href": "/about/"
+            },
+            {
+                "text": "Explore the timeline",
+                "href": "/timeline/"
+            },
+            {
+                "text": "catalog.data.gov",
+                "href": "https://catalog.data.gov/"
+            },
+            {
+                "text": "data.gov/metrics",
+                "href": "https://data.gov/metrics"
+            },
+            {
+                "text": "Digital.gov blog post.",
+                "href": "https://digital.gov/2024/09/13/datagov-launches-metrics-tools/"
+            },
+            {
+                "text": "",
+                "href": "/user-guide/#dataset-totals"
+            },
+            {
+                "text": "",
+                "href": "https://resources.data.gov"
+            }
+        ]
+    }
+]

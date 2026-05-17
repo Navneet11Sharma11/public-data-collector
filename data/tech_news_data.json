@@ -1,0 +1,88 @@
+[
+    {
+        "source": "tech_news",
+        "title": "TechCrunch | Startup and Technology News",
+        "links": [
+            {
+                "text": "TechCrunch Desktop Logo",
+                "href": "https://techcrunch.com"
+            },
+            {
+                "text": "TechCrunch Mobile Logo",
+                "href": "https://techcrunch.com"
+            },
+            {
+                "text": "Latest",
+                "href": "/latest/"
+            },
+            {
+                "text": "Startups",
+                "href": "/category/startups/"
+            },
+            {
+                "text": "Venture",
+                "href": "/category/venture/"
+            },
+            {
+                "text": "Apple",
+                "href": "/tag/apple/"
+            },
+            {
+                "text": "Security",
+                "href": "/category/security/"
+            },
+            {
+                "text": "AI",
+                "href": "/category/artificial-intelligence/"
+            },
+            {
+                "text": "Apps",
+                "href": "/category/apps/"
+            },
+            {
+                "text": "Events",
+                "href": "/events/"
+            },
+            {
+                "text": "Podcasts",
+                "href": "/podcasts/"
+            },
+            {
+                "text": "Newsletters",
+                "href": "/newsletters/"
+            },
+            {
+                "text": "Latest",
+                "href": "/latest/"
+            },
+            {
+                "text": "AI",
+                "href": "/category/artificial-intelligence/"
+            },
+            {
+                "text": "Amazon",
+                "href": "/tag/amazon/"
+            },
+            {
+                "text": "Apps",
+                "href": "/category/apps/"
+            },
+            {
+                "text": "Biotech & Health",
+                "href": "/category/biotech-health/"
+            },
+            {
+                "text": "Climate",
+                "href": "/category/climate/"
+            },
+            {
+                "text": "Cloud Computing",
+                "href": "/tag/cloud-computing/"
+            },
+            {
+                "text": "Commerce",
+                "href": "/category/commerce/"
+            }
+        ]
+    }
+]
